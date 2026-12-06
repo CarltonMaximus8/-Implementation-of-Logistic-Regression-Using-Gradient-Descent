@@ -1,4 +1,4 @@
-<img width="875" height="911" alt="image" src="https://github.com/user-attachments/assets/2105377f-f3ab-4726-a48f-e7bbb6def986" /># Implementation-of-Logistic-Regression-Using-Gradient-Descent
+
 
 ## AIM:
 To write a program to implement the the Logistic Regression Using Gradient Descent.
