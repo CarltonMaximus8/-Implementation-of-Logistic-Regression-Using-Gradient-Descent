@@ -8,10 +8,14 @@ To write a program to implement the the Logistic Regression Using Gradient Desce
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
 ## Algorithm
-1. 
-2. 
-3. 
-4. 
+1. Load the placement dataset, remove unnecessary columns (sl_no, salary), and convert categorical attributes into numeric values using category codes.
+
+2.Separate the dataset into feature matrix (X) and target vector (y), initialize random weights (θ), and define the sigmoid and loss functions.
+
+3.Train the Logistic Regression model using Gradient Descent by repeatedly updating weights to minimize the prediction error over multiple iterations.
+
+4.Use the trained model to predict placement status, calculate accuracy, and classify new student records as placed or not placed.
+
 
 ## Program:
 ```
